@@ -1,0 +1,24 @@
+body {
+    background-color: #f8f9fa; /* Màu nền nhẹ nhàng */
+    color: #343a40; /* Màu chữ chính */
+}
+
+.navbar-brand {
+    font-weight: bold;
+    color: #ffc107 !important; /* Màu vàng cho tên brand */
+}
+
+.card-title {
+    font-weight: bold;
+}
+
+/* Ví dụ cho một màu sắc tùy chỉnh */
+.text-danger {
+    color: #dc3545 !important;
+}
+.text-success {
+    color: #28a745 !important;
+}
+.text-primary {
+    color: #007bff !important;
+}
